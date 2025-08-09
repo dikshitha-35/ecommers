@@ -1,0 +1,65 @@
+*{
+    margin:0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar{
+    background-color: rgb(204, 44, 89);
+}
+.navbar-brand{
+    width:8%;
+}
+.nav-item .nav-link{
+    color:white;
+}
+.fa-bars{
+    color:white;
+}
+#home{
+    background-image: url('https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500');
+    width:100vw;
+    height:70vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.Organic{
+    color:white;
+    font-weight: bold;
+    text-shadow: 2px 3px 4px black;
+}
+.aboutcontent{
+    padding:2%;
+}
+.aboutcontent h1{
+    color: rgb(208, 83, 104);
+}
+.aboutcontent p{
+    line-height: 30px;
+}
+.d-block{
+    aspect-ratio: 3/1;
+}
+.fruit{
+   width:70%;
+}
+.input-group-text{
+    background-color: #f15183 !important;
+    color:white !important;
+    border-radius: 10px;
+    border:none !important;
+}
+#footer{
+    background-color:#f15183;
+    padding:2%;
+}
+.links h5,p{
+    color:white;
+}
+.links h5{
+    text-decoration: 2px solid green underline;
+}
+.last .fa-brands{
+    color:white;
+    font-size: 30px;
+    margin-right: 1%;
+}
